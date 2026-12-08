@@ -3,9 +3,10 @@
 Landing page "Grow in Poland, with people you know by name" for British manufacturers growing in Poland.
 
 - `index.html`: page content
-- `styles.css`: styles (milky tea #cdb094, sky #bccbe0, ink #23264a; Jost + Pinyon Script; light and dark mode)
+- `styles.css`: styles following the J.Dauman Group Brandguide (Sept 2023): Group Milky Tea #ceb093, Group Sky #bdcde3, Group Stamp #212347; Neuzeit Grotesk type scale; picture + pixel + pad imagery; left white margin with vertical logo
 - `script.js`: pixel-tile map, situation tabs, contact form (validation only)
-- `assets/`: photos
+- `assets/`: logo (`logo.svg`, `logo-vertical.svg`, `favicon.svg`, traced from the brandbook vectors) and photos
+- `assets/fonts/`: Neuzeit Grotesk Light/Regular/Bold (woff2, woff). Not committed while this repo is public: the font is a commercial URW++ typeface
 
 No build step. On Vercel use Framework Preset "Other" with an empty build command.
 
