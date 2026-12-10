@@ -306,3 +306,11 @@ footer b{display:block}
 .aside .sq{margin:6px 0 22px}
 @media(max-width:900px){.nums2.n3{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.nums2.n3{grid-template-columns:1fr}}
+/* Offices */
+.offs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,32px);margin-top:clamp(40px,5vw,64px)}
+.offs img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:18px}
+.offs h3{margin:0}
+.offs .lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--tea-d);margin:4px 0 12px}
+.offs p{font-size:15px;margin:0 0 10px;color:var(--muted)}
+.offs a{color:var(--ink)}
+@media(max-width:900px){.offs{grid-template-columns:1fr}}
