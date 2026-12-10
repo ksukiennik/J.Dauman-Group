@@ -58,15 +58,15 @@ header .btn{white-space:nowrap;min-height:42px;padding:0 18px;font-size:14px}
 
 /* hero: layout type "left margin white + picture" — picture in soft light, milky tea pad, pixels */
 .hero{position:relative;background:var(--tea);overflow:hidden;color:var(--ink)}
-.hero .pic{position:absolute;inset:0;background:url(krakow-hero.jpg) 0% 50%/cover no-repeat;mix-blend-mode:soft-light}
-.hero .pad{position:absolute;inset:0 auto 0 0;width:min(62%,780px);background:var(--tea);opacity:.78}
+.hero .pic{position:absolute;inset:0;background:url(krakow-hero.jpg) 0% 50%/cover no-repeat}
+.hero .pad{position:absolute;inset:0 auto 0 0;width:min(62%,780px);background:var(--tea);opacity:.88}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);min-height:min(78svh,760px);align-items:end}
 .hero .txt{position:relative;z-index:2;padding:clamp(40px,6vw,96px) 0}
-.hero .lead{margin:26px 0 34px;max-width:34em}
+.hero .lead{margin:26px 0 34px;max-width:30em}
 .since{font-size:14px;margin-bottom:26px}
 .px{position:absolute;pointer-events:none}
 .px i{position:absolute;display:block}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero .pad{width:100%;opacity:.82}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero .pic{bottom:auto;height:clamp(220px,52vw,420px);background-position:center 40%}.hero .pad{inset:clamp(220px,52vw,420px) 0 0 0;width:100%;opacity:1}.hero .txt{padding-top:calc(clamp(220px,52vw,420px) + 32px)}}
 
 /* figures + map: plain white */
 .why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
