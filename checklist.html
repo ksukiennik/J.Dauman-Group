@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before You Quote for a Polish Customer | J.Dauman Group</title>
+<meta name="claude:search" content="Part of a draft website for a UK and Poland business group helping UK manufacturers sell in Poland. Built to a 2023 brand book: white left margin with a vertical logo, milky tea and sky fields, square brand pixels.">
+<meta name="description" content="A five-point checklist for UK manufacturers preparing a quote for a Polish customer.">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="rail" aria-hidden="true">
+  <span class="mark">J. Dauman Group</span>
+  <img src="logo-group-vertical.png" alt="">
+</aside>
+<div class="page">
+<header>
+  <div class="bar">
+    <a class="hlogo" href="index.html" aria-label="J.Dauman Group home"><img src="logo-group.png" alt="J.Dauman Group"></a>
+    <nav aria-label="Site">
+      <a href="index.html#why">Why Poland</a>
+      <a href="index.html#paths">How we help</a>
+      <a href="index.html#who">Your contact</a>
+      <a href="checklist.html">Checklist</a>
+      <a href="webinar.html">Webinar</a>
+    </nav>
+    <a class="btn" href="index.html#contact">Book a call</a>
+  </div>
+</header>
+<main>
+<section class="band sub">
+  <div class="px" data-seed="21" data-cols="6" data-rows="5" style="right:0;top:0" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="crumb"><a href="index.html">Poland</a> · Checklist</span>
+    <h1 class="h1">Before You Quote for a Polish Customer</h1>
+    <p class="lead">A short checklist for UK manufacturers preparing a quote for a Polish customer. Five questions that change both the cost and the delivery date. Leave your details and the PDF is yours.</p>
+  </div>
+</section>
+<section class="band"><div class="wrap two-col">
+<div class="prose">
+  <h2>What the checklist covers</h2>
+  <ol class="list" style="padding:0;background:none">
+    <li><div><b>Who is the importer?</b><span>Agree who clears the goods and who owes import VAT and duty.</span></div></li>
+    <li><div><b>Which delivery terms?</b><span>Choose terms you can manage, and know what DAP or DDP commits you to.</span></div></li>
+    <li><div><b>What goes into the price?</b><span>Freight, insurance, clearance, duty, distributor margin, service and returns.</span></div></li>
+    <li><div><b>Does the product qualify for zero tariffs?</b><span>Check the commodity code and the rules of origin before you quote.</span></div></li>
+    <li><div><b>Who supports the buyer after delivery?</b><span>Installation, spare parts and servicing, and who pays for them.</span></div></li>
+  </ol>
+  <p style="margin-top:24px">Prefer to talk it through? Join the webinar of the same name, <a href="webinar.html">Your First Shipment to Poland: What to Check Before You Quote</a>.</p>
+</div>
+<form id="cf" class="aside" novalidate style="background:var(--sky-30)">
+  <h3>Get the checklist</h3>
+  <div><label for="c_nm">Full name</label><input id="c_nm" name="name" autocomplete="name" required></div>
+  <div><label for="c_co">Company</label><input id="c_co" name="company" autocomplete="organization" required></div>
+  <div><label for="c_em">Work email</label><input id="c_em" name="email" type="email" autocomplete="email" required></div>
+  <div><label for="c_pr">Product <span style="font-weight:400">(optional)</span></label><input id="c_pr" name="product" placeholder="e.g. packaging machinery"></div>
+  <label class="tick"><input type="checkbox" name="call"> I’d also like a call with Grażyna</label>
+  <input type="hidden" name="source" value="checklist"><input type="hidden" name="owner" value="Grażyna Jaworska">
+  <p class="err" id="c_er" role="alert">Please add your name, company and a valid work email.</p>
+  <button class="btn" type="submit">Get the checklist</button>
+  <p class="fine">We use your details to send the checklist and, if you ask, to arrange a call. See our <a href="privacy.html">privacy notice</a>.</p>
+  <div class="done" id="c_dn" role="status"><b>Thank you.</b> The checklist is on its way to your inbox. <span class="pdfnote">(Preview only: on the live site the PDF, Before-You-Quote-Poland.pdf, is emailed and offered as a download here.)</span></div>
+</form>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><img src="logo-group.png" alt="J.Dauman Group"><p class="fine">London · Warsaw · Kraków</p></div>
+    <div><b>J.Dauman Group</b>Services and expansion<br><b style="margin-top:10px">J.Dauman Poland</b>Structure design and implementation</div>
+    <div><b>J.Dauman Legal</b>Legal services<br><b style="margin-top:10px">J.Dauman Logistics</b>Transport, customs and warehousing</div>
+    <div><b>Pages</b><a href="exploring-poland.html">Exploring Poland</a><br><a href="first-shipment.html">Buyer or order</a><br><a href="local-operations.html">Local operations</a><br><a href="case-studies.html">Case studies</a><br><a href="checklist.html">Checklist</a> · <a href="webinar.html">Webinar</a><br><a href="index.html#contact">Contact</a> · <a href="privacy.html">Privacy notice</a></div>
+  </div>
+</footer>
+</div>
+<script src="site.js"></script>
+<script>
+{
+  const f = document.getElementById('cf');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const ok = ['c_nm','c_co'].every(id => document.getElementById(id).value.trim()) && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(document.getElementById('c_em').value.trim());
+    document.getElementById('c_er').style.display = ok ? 'none' : 'block';
+    if (ok) document.getElementById('c_dn').style.display = 'block';
+    // For the web developer: send to the CRM (source = checklist), email the PDF, then show the download.
+  });
+}
+</script>
+</body>
+</html>

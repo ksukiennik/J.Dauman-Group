@@ -1,21 +1,20 @@
-# J.Dauman Group — website
+# J.Dauman Group — Poland site (v6)
 
-Landing page "Grow in Poland, with people you know by name" for British manufacturers growing in Poland.
+Static multi-page site for UK businesses selling to and operating in Poland. No build step: on Vercel use Framework Preset "Other" with an empty build command.
 
-- `index.html`: page content
-- `styles.css`: styles following the J.Dauman Group Brandguide (Sept 2023): Group Milky Tea #ceb093, Group Sky #bdcde3, Group Stamp #212347; Neuzeit Grotesk type scale; picture + pixel + pad imagery; left white margin with vertical logo
-- `script.js`: pixel-tile map, situation tabs, contact form (validation only)
-- `assets/`: logo (`logo.svg`, `logo-vertical.svg`, `favicon.svg`, traced from the brandbook vectors) and photos
-- `assets/fonts/`: Neuzeit Grotesk Light/Regular/Bold (woff2, woff). Not committed while this repo is public: the font is a commercial URW++ typeface
+## Pages
+- `index.html`: home (why Poland, three starting points, your UK contact, checklist and webinar, FAQ, contact form)
+- `exploring-poland.html`, `first-shipment.html`, `local-operations.html`: one page per starting point
+- `checklist.html`, `webinar.html`: lead magnets with their own forms
+- `case-studies.html`: case study format; cases are added only with written client approval
+- `privacy.html`, `thank-you.html`
 
-No build step. On Vercel use Framework Preset "Other" with an empty build command.
+## Shared files
+- `style.css`, `site.js` (brand pixel pattern), `icon.svg`, `logo-group*.png`, `hero.jpg`, `glass.jpg`
+- Font: Figtree from Google Fonts
 
-## Before launch (items highlighted on the page)
-- Piotr: +48 number, and whether he is the Poland contact
-- Warsaw and Kraków addresses and phone numbers
-- Review price ("Reviews start from £…") and webinar date
-- Approve Grażyna's quote and her bio details
-- Privacy notice page
-- Connect the contact form to the enquiry inbox / CRM
-- Remove the "Draft for review" bar
-- Polish language version (not built yet)
+## Before launch
+- Connect the three forms (home, checklist, webinar) to the CRM; the code marks where
+- Fill every highlighted placeholder (`.tbc`), including the privacy notice items for legal review
+- Confirm market figures against their sources
+- `assets/fonts/` (Neuzeit Grotesk) is git-ignored while this repo is public
