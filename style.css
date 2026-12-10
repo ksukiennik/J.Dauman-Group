@@ -282,3 +282,10 @@ footer b{display:block}
 @media(max-width:700px){.pathnav{grid-template-columns:1fr}}
 .more{display:inline-block;margin:0 0 14px;font-weight:700;font-size:15px}
 .pdfnote{font-size:14px;color:var(--muted)}
+/* About us */
+.about .args{grid-template-columns:repeat(2,minmax(0,1fr))}
+.about .args p+p{margin-top:12px}
+.cos{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,64px);margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--ink)}
+.cos p{color:var(--muted);margin-top:10px}
+.cos .sq{margin:0}
+@media(max-width:900px){.about .args,.cos{grid-template-columns:1fr}}
