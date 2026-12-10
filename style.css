@@ -285,3 +285,17 @@ footer b{display:block}
 .cos p{color:var(--muted);margin-top:10px}
 .cos .sq{margin:0}
 @media(max-width:900px){.about .args,.cos{grid-template-columns:1fr}}
+/* Services (one group, one contact) */
+.svcs .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.svcs-side{position:sticky;top:110px}
+.svcs-logo{width:110px;height:auto;display:block;margin-bottom:clamp(24px,3vw,40px)}
+.svcs .kick{font-size:12px;margin:0 0 14px}
+.svcs .lead{margin:20px 0 28px;color:var(--ink)}
+.svcs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(20px,2.6vw,32px)}
+.svcs-grid article{padding:0 0 26px;margin-bottom:26px;border-bottom:1px solid rgba(29,29,27,.25)}
+.svcs-grid h3{font-size:19px;line-height:1.25;margin:0 0 8px}
+.svcs-grid p{font-size:15px;margin:0 0 14px}
+.svcs .by{display:flex;gap:14px;align-items:baseline;font-size:13px}
+.svcs .by a{font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+@media(max-width:900px){.svcs .wrap{grid-template-columns:1fr}.svcs-side{position:static}}
+@media(max-width:560px){.svcs-grid{grid-template-columns:1fr}}
