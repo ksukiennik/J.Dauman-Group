@@ -299,3 +299,10 @@ footer b{display:block}
 .svcs .by a{font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
 @media(max-width:900px){.svcs .wrap{grid-template-columns:1fr}.svcs-side{position:static}}
 @media(max-width:560px){.svcs-grid{grid-template-columns:1fr}}
+/* Why Poland page */
+.nums2.n3{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:clamp(28px,3vw,44px);margin-top:clamp(24px,3vw,40px)}
+.reasons h2:first-child{margin-top:0}
+.reasons h2 span{color:var(--tea-d)}
+.aside .sq{margin:6px 0 22px}
+@media(max-width:900px){.nums2.n3{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.nums2.n3{grid-template-columns:1fr}}
