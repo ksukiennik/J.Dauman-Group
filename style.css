@@ -228,7 +228,7 @@ footer .fine{margin-top:6px}
 /* v6 */
 .nums2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
 .nums2 div{border-top:1px solid var(--ink);padding-top:18px}
-.nums2 b{display:block;font-size:clamp(44px,5vw,70px);font-weight:300;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.nums2 b{display:block;font-size:clamp(34px,3.4vw,48px);font-weight:300;line-height:1;letter-spacing:-.02em;white-space:nowrap}
 .nums2 span{display:block;margin-top:12px;color:var(--muted)}
 .figs2 .src{margin-top:24px}
 @media(max-width:900px){.nums2{grid-template-columns:1fr 1fr;row-gap:28px}}
@@ -306,14 +306,3 @@ footer b{display:block}
 .aside .sq{margin:6px 0 22px}
 @media(max-width:900px){.nums2.n3{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.nums2.n3{grid-template-columns:1fr}}
-/* Counters and rising bar charts */
-@media(min-width:561px){.nums2:has([data-grow]) > div:not([data-grow]) b{padding-bottom:82px}}
-.nums2 .trend{display:block;width:132px;height:64px;margin-top:18px;overflow:visible}
-.nums2 .trend .bar{fill:var(--tea);transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .7s cubic-bezier(.2,.8,.2,1.15);transition-delay:calc(var(--i) * .16s)}
-.nums2 .trend .bar:last-of-type{fill:var(--tea-d)}
-.nums2 .trend path{fill:none;stroke:var(--stamp,#212347);stroke-width:2.5;stroke-linecap:square;stroke-dasharray:160;stroke-dashoffset:160;transition:stroke-dashoffset .9s ease-out .7s}
-.nums2 .trend .ar{transition-delay:1.5s;transition-duration:.3s}
-.nums2 .on .trend .bar{transform:scaleY(1);animation:rise 2.8s ease-in-out calc(1.8s + var(--i) * .12s) infinite}
-.nums2 .on .trend path{stroke-dashoffset:0}
-@keyframes rise{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.12)}}
-@media(prefers-reduced-motion:reduce){.nums2 .trend .bar{transform:none;transition:none;animation:none!important}.nums2 .trend path{transition:none;stroke-dashoffset:0}}
