@@ -344,3 +344,25 @@ footer b{display:block}
 #why .nums2 div{padding-top:12px}
 #why .nums2 span{margin-top:6px}
 #why .cta{margin-top:clamp(18px,2vw,28px)!important}
+/* About us page */
+.expect{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:clamp(24px,3vw,40px)}
+.expect h3{font-size:19px}
+.tl{list-style:none;margin:12px 0 0;padding:0;border-left:2px solid var(--tea)}
+.tl li{position:relative;padding:0 0 18px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--tea-d)}
+.tl b{display:block;font-size:18px}
+.tl span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.orgs{margin-top:8px}
+.orgs p{color:var(--ink)}
+.quals{margin-top:clamp(20px,3vw,36px)}
+.quals ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.quals li{border:1px solid var(--ink);padding:8px 14px;font-size:14px;font-weight:700}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(24px,3vw,40px)}
+.people article{display:grid;grid-template-columns:140px minmax(0,1fr);gap:22px;align-items:start}
+.people img,.people .ini{width:140px;height:175px;object-fit:cover;object-position:50% 20%;display:block}
+.people .ini{background:var(--tea);display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:300}
+.people h3{margin:0}
+.people .lbl{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:4px 0 10px;opacity:.7}
+.people p{font-size:15px}
+@media(max-width:900px){.expect{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr}}
+@media(max-width:560px){.expect{grid-template-columns:1fr}.people article{grid-template-columns:100px minmax(0,1fr)}.people img,.people .ini{width:100px;height:125px}}
