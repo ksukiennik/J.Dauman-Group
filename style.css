@@ -342,3 +342,5 @@ footer b{display:block}
 @media(max-width:860px){.gcard{max-width:320px}
   .gmore{position:static;width:auto;max-height:0;padding:0 20px;clip-path:none;box-shadow:none;transition:max-height .35s ease,padding .35s,visibility .35s}
   .gcard:hover .gmore,.gcard:focus-within .gmore{max-height:640px;padding:20px}}
+/* Grażyna bio text (one block) */
+.gbio{font-size:clamp(17px,1.35vw,19px);line-height:1.6;color:var(--ink);margin:0 0 14px;max-width:40em}
