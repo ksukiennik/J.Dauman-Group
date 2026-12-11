@@ -338,3 +338,9 @@ footer b{display:block}
 @media(max-width:520px){.gfacts{grid-template-columns:1fr}.gfacts > div:nth-child(2){order:0}}
 /* Grażyna bio text (one block) */
 .gbio{font-size:clamp(17px,1.35vw,19px);line-height:1.6;color:var(--ink);margin:0 0 14px;max-width:40em}
+/* Why Poland strip on home: compact */
+#why{padding-top:clamp(32px,3.6vw,56px);padding-bottom:clamp(32px,3.6vw,56px)}
+#why .head{margin-bottom:clamp(16px,2vw,28px)}
+#why .nums2 div{padding-top:12px}
+#why .nums2 span{margin-top:6px}
+#why .cta{margin-top:clamp(18px,2vw,28px)!important}
