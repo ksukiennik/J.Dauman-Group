@@ -372,3 +372,15 @@ footer b{display:block}
   .hero .txt{justify-self:start;width:fit-content;max-width:100%}
   .hero .txt::before{content:"";position:absolute;top:-2000px;bottom:-2000px;left:-100vw;right:calc(-1 * clamp(32px,3vw,56px));background:var(--tea);opacity:.88;z-index:-1;pointer-events:none}
 }
+
+/* Home page, Dec 2026: gateway sections and the two-minute check */
+.kick{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px;color:var(--tea-d)}
+.tea .kick,.svcs .kick{color:var(--ink)}
+.args h3{margin:0}
+.quiz{display:grid;gap:22px;background:var(--bg);padding:clamp(22px,2.6vw,34px)}
+.qres{display:none;padding:18px 20px;background:var(--sky-30);border-left:4px solid var(--sky)}
+.qres h3{margin:0 0 6px}.qres p{margin:0 0 12px}
+.qres a{font-weight:700}
+#sources ul li{margin-bottom:4px}
+@media(max-width:900px){.args{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.args{grid-template-columns:1fr}}
