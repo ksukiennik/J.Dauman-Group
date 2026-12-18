@@ -386,3 +386,6 @@ footer b{display:block}
 @media(max-width:560px){.args{grid-template-columns:1fr}}
 /* Hero: a little shorter */
 @media(min-width:901px){.hero.band{padding-top:clamp(12px,1.5vw,24px);padding-bottom:clamp(12px,1.5vw,24px)}.hero .txt{padding:clamp(32px,4vw,64px) 0}}
+
+footer .addr{margin-top:12px;line-height:1.5}
+footer .addr b{margin-bottom:2px;font-size:13px}
