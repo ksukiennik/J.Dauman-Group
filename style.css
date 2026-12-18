@@ -366,3 +366,9 @@ footer b{display:block}
 .people p{font-size:15px}
 @media(max-width:900px){.expect{grid-template-columns:1fr 1fr}.people{grid-template-columns:1fr}}
 @media(max-width:560px){.expect{grid-template-columns:1fr}.people article{grid-template-columns:100px minmax(0,1fr)}.people img,.people .ini{width:100px;height:125px}}
+/* Hero: tea panel always covers the whole text block */
+@media(min-width:901px){
+  .hero .pad{display:none}
+  .hero .txt{justify-self:start;width:fit-content;max-width:100%}
+  .hero .txt::before{content:"";position:absolute;top:-2000px;bottom:-2000px;left:-100vw;right:calc(-1 * clamp(32px,3vw,56px));background:var(--tea);opacity:.88;z-index:-1;pointer-events:none}
+}
