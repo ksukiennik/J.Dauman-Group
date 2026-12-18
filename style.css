@@ -389,3 +389,11 @@ footer b{display:block}
 
 footer .addr{margin-top:12px;line-height:1.5}
 footer .addr b{margin-bottom:2px;font-size:13px}
+
+/* Services page */
+.svc-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,64px)}
+.svc-item{border-top:1px solid var(--ink);padding:22px 0 26px;scroll-margin-top:90px}
+.svc-item h3{margin:0 0 8px}.svc-item p{margin:0 0 10px;color:var(--muted)}
+.svc-item .fine{color:var(--ink);margin:4px 0 0}
+@media(max-width:820px){.svc-list{grid-template-columns:1fr}}
+.covers a{border:1px solid var(--ink);padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink)}
