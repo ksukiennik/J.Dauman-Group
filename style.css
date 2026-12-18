@@ -55,7 +55,7 @@ header .btn{white-space:nowrap;min-height:42px;padding:0 18px;font-size:14px}
 .hero{position:relative;background:var(--tea);overflow:hidden;color:var(--ink)}
 .hero .pic{position:absolute;inset:0;background:url(krakow-hero.jpg) 0% 50%/cover no-repeat}
 .hero .pad{position:absolute;inset:0 auto 0 0;width:min(62%,780px);background:var(--tea);opacity:.88}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);min-height:min(78svh,760px);align-items:end}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);min-height:min(64svh,620px);align-items:end}
 .hero .txt{position:relative;z-index:2;padding:clamp(40px,6vw,96px) 0}
 .hero .lead{margin:26px 0 34px;max-width:30em}
 .since{font-size:14px;margin-bottom:26px}
@@ -384,3 +384,5 @@ footer b{display:block}
 #sources ul li{margin-bottom:4px}
 @media(max-width:900px){.args{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.args{grid-template-columns:1fr}}
+/* Hero: a little shorter */
+@media(min-width:901px){.hero.band{padding-top:clamp(12px,1.5vw,24px);padding-bottom:clamp(12px,1.5vw,24px)}.hero .txt{padding:clamp(32px,4vw,64px) 0}}
