@@ -397,3 +397,6 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 .svc-item .fine{color:var(--ink);margin:4px 0 0}
 @media(max-width:820px){.svc-list{grid-template-columns:1fr}}
 .covers a{border:1px solid var(--ink);padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink)}
+
+/* Poland in numbers (home): tighter band */
+#numbers.band{padding-top:clamp(32px,3.6vw,56px);padding-bottom:clamp(32px,3.6vw,56px)}
