@@ -1,4 +1,4 @@
-/* Two-minute check: suggests a starting point and passes it to the enquiry form on the home page */
+/* Two-minute check (home page): suggests a starting point and passes it to the enquiry form */
 (function () {
   var quiz = document.getElementById('quiz'); if (!quiz) return;
   var qres = document.getElementById('qres'), qerr = document.getElementById('qerr');
