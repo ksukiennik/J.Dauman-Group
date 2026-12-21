@@ -53,7 +53,7 @@ header .btn{white-space:nowrap;min-height:42px;padding:0 18px;font-size:14px}
 
 /* hero: layout type "left margin white + picture" — picture in soft light, milky tea pad, pixels */
 .hero{position:relative;background:var(--tea);overflow:hidden;color:var(--ink)}
-.hero .pic{position:absolute;inset:0;background:url(krakow-hero.jpg) 0% 50%/cover no-repeat}
+.hero .pic{position:absolute;inset:0;background:url(warsaw-hero.jpg) 62% 40%/cover no-repeat}
 .hero .pad{position:absolute;inset:0 auto 0 0;width:min(62%,780px);background:var(--tea);opacity:.88}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);min-height:min(64svh,620px);align-items:end}
 .hero .txt{position:relative;z-index:2;padding:clamp(40px,6vw,96px) 0}
@@ -411,3 +411,6 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 .rv .rv-i{opacity:0;transform:translateY(28px);transition:opacity .5s ease var(--d,0ms),transform .7s cubic-bezier(.34,1.56,.64,1) var(--d,0ms)}
 .rv.in .rv-i{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.rv,.rv .rv-i{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Warsaw hero: keep the Palace of Culture in the visible right half on desktop */
+@media(min-width:901px){.hero .pic{background-size:130% auto;background-position:0 30%}}
