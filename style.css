@@ -431,5 +431,5 @@ button,input,select,textarea{font-family:var(--font)}
 #why .btn.line:hover{background:var(--tea-30,#f0e7de);border-color:var(--tea-30,#f0e7de)}
 
 /* How Poland works as your gateway (home): tighter band */
-#gateway.band{padding-top:clamp(32px,3.6vw,56px);padding-bottom:clamp(32px,3.6vw,56px)}
-#gateway .head{margin-bottom:clamp(20px,2.4vw,32px)}
+#gateway.band{padding-top:clamp(26px,2.8vw,42px);padding-bottom:clamp(26px,2.8vw,42px)}
+#gateway .head{margin-bottom:clamp(16px,1.8vw,24px)}
