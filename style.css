@@ -420,3 +420,9 @@ button,input,select,textarea{font-family:var(--font)}
 
 /* Warsaw hero: photo fills the right half on desktop (2000 x 1125 source, Palace of Culture kept in view) */
 @media(min-width:901px){.hero .pic{left:50%;background-size:cover;background-position:55% 40%}.hero .txt::before{opacity:1}}
+
+/* Why Poland first (home): Kraków photo under the whole stripe, with a light sky cover so the text stays readable */
+#why{position:relative;background:url(krakow-why.jpg) 0 38%/cover no-repeat}
+#why::before{content:"";position:absolute;inset:0;background:var(--sky-30);opacity:.74;pointer-events:none}
+#why > .wrap{position:relative;z-index:1}
+#why .head p,#why p{color:var(--ink)}
