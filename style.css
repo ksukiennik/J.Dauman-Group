@@ -433,3 +433,8 @@ button,input,select,textarea{font-family:var(--font)}
 /* How Poland works as your gateway (home): tighter band */
 #gateway.band{padding-top:clamp(26px,2.8vw,42px);padding-bottom:clamp(26px,2.8vw,42px)}
 #gateway .head{margin-bottom:clamp(16px,1.8vw,24px)}
+.replier{display:flex;gap:16px;align-items:center;margin-top:clamp(20px,2.4vw,32px)}
+.replier img{width:72px;height:72px;object-fit:cover;object-position:50% 20%;flex:none}
+.replier b{display:block;font-size:16px}
+.replier span{display:block;font-size:13px;opacity:.75;margin:2px 0 6px}
+.replier a{font-size:14px}
