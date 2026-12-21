@@ -2,14 +2,19 @@
    IDEA   the brand book's own pages: white left margin with the vertical logo, layouts of picture, colour or plain white
    PICTURE brand photography in three layers: picture in soft light, milky tea pad, 45px brand pixels in tints and shades
    COLOUR Group Milky Tea #c8b19a (official RGB logo file) main, Group Sky #bdcde3 second, Group Stamp #212347 accent only as small squares (as in the book), ink #1d1d1b for text and buttons, white
-   TYPE   Neuzeit Grotesk (licensed font; Figtree stands in until it is loaded): H0 Light 100, H1 Bold 70, H2 Bold 35, H3 Bold 21, lead 21, body 16, point Bold 14
+   TYPE   Neuzeit Grotesk (self-hosted in assets/fonts): H0 Light 100, H1 Bold 70, H2 Bold 35, H3 Bold 21, lead 21, body 16, point Bold 14
    LAYOUT built vertically, logo stuck to the left margin, every paragraph aligned left; the logo is never white, so the page stays light */
+@font-face{font-family:"Neuzeit Grotesk";src:url("assets/fonts/NeuzeitGro-Lig.woff2") format("woff2"),url("assets/fonts/NeuzeitGro-Lig.woff") format("woff");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Neuzeit Grotesk";src:url("assets/fonts/NeuzeitGro-Reg.woff2") format("woff2"),url("assets/fonts/NeuzeitGro-Reg.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Neuzeit Grotesk";src:url("assets/fonts/NeuzeitGro-Bol.woff2") format("woff2"),url("assets/fonts/NeuzeitGro-Bol.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Neuzeit Grotesk";src:url("assets/fonts/NeuzeitGro-Bla.woff2") format("woff2"),url("assets/fonts/NeuzeitGro-Bla.woff") format("woff");font-weight:900;font-style:normal;font-display:swap}
+
 :root{color-scheme:light;
   --tea:#c8b19a;--tea-90:#d3b89e;--tea-60:#e2d0be;--tea-30:#f0e7de;--tea-d:#b3946f;
   --sky:#bdcde3;--sky-60:#d7e1ee;--sky-30:#ebf0f7;--sky-d:#97a9c2;
   --stamp:#212347;--ink:#1d1d1b;--muted:#55544f;--line:#e4ddd4;--bg:#ffffff;
   --px:clamp(24px,3.1vw,45px);
-  --font:"Neuzeit Grotesk","neuzeit-grotesk",Figtree,"Helvetica Neue",Arial,sans-serif}
+  --font:"Neuzeit Grotesk","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font);overflow-x:clip}
@@ -411,6 +416,8 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 .rv .rv-i{opacity:0;transform:translateY(28px);transition:opacity .5s ease var(--d,0ms),transform .7s cubic-bezier(.34,1.56,.64,1) var(--d,0ms)}
 .rv.in .rv-i{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.rv,.rv .rv-i{opacity:1!important;transform:none!important;transition:none!important}}
+
+button,input,select,textarea{font-family:var(--font)}
 
 /* Warsaw hero: photo framed in the right half on desktop, shown well under its real size so it stays sharp */
 @media(min-width:901px){.hero .pic{left:calc(50% + clamp(24px,3vw,48px));right:max(5vw,16px,calc((100% - 1180px) / 2));top:clamp(28px,3vw,48px);bottom:clamp(28px,3vw,48px);background-size:cover;background-position:55% 40%}.hero .txt::before{opacity:1}}
