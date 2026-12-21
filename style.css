@@ -404,8 +404,7 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 .covers a{border:1px solid var(--ink);padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink)}
 
 /* Poland in numbers (home): tighter band */
-#numbers.band{padding-top:clamp(24px,2.4vw,36px);padding-bottom:clamp(24px,2.4vw,36px)}
-#numbers h2{font-size:clamp(20px,1.8vw,26px)}
+#numbers.band{padding-top:clamp(18px,1.8vw,28px);padding-bottom:clamp(18px,1.8vw,28px)}
 #numbers .nums2 div{padding-top:12px}
 #numbers .nums2 b{font-size:clamp(28px,2.6vw,38px)}
 #numbers .nums2 span{margin-top:8px;font-size:14px;line-height:1.45}
