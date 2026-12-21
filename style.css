@@ -429,3 +429,7 @@ button,input,select,textarea{font-family:var(--font)}
 #why p{opacity:.92}
 #why .btn.line{background:#fff;color:var(--ink);border-color:#fff}
 #why .btn.line:hover{background:var(--tea-30,#f0e7de);border-color:var(--tea-30,#f0e7de)}
+
+/* How Poland works as your gateway (home): tighter band */
+#gateway.band{padding-top:clamp(32px,3.6vw,56px);padding-bottom:clamp(32px,3.6vw,56px)}
+#gateway .head{margin-bottom:clamp(20px,2.4vw,32px)}
