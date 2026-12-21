@@ -412,5 +412,5 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 .rv.in .rv-i{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.rv,.rv .rv-i{opacity:1!important;transform:none!important;transition:none!important}}
 
-/* Warsaw hero: keep the Palace of Culture in the visible right half on desktop */
-@media(min-width:901px){.hero .pic{background-size:130% auto;background-position:0 30%}}
+/* Warsaw hero: photo in the right half on desktop, never enlarged, so it stays sharp */
+@media(min-width:901px){.hero .pic{left:50%;background-size:cover;background-position:55% 35%}.hero .txt::before{opacity:1}}
