@@ -412,5 +412,5 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 .rv.in .rv-i{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.rv,.rv .rv-i{opacity:1!important;transform:none!important;transition:none!important}}
 
-/* Warsaw hero: photo in the right half on desktop, never enlarged, so it stays sharp */
-@media(min-width:901px){.hero .pic{left:50%;background-size:cover;background-position:55% 35%}.hero .txt::before{opacity:1}}
+/* Warsaw hero: photo framed in the right half on desktop, shown well under its real size so it stays sharp */
+@media(min-width:901px){.hero .pic{left:calc(50% + clamp(24px,3vw,48px));right:max(5vw,16px,calc((100% - 1180px) / 2));top:clamp(28px,3vw,48px);bottom:clamp(28px,3vw,48px);background-size:cover;background-position:55% 40%}.hero .txt::before{opacity:1}}
