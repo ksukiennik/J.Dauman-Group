@@ -404,3 +404,10 @@ footer .addr b{margin-bottom:2px;font-size:13px}
 #numbers .nums2 div{padding-top:12px}
 #numbers .nums2 b{font-size:clamp(28px,2.6vw,38px)}
 #numbers .nums2 span{margin-top:8px;font-size:14px;line-height:1.45}
+
+/* Scroll reveal: sections jump in */
+.rv{opacity:0;transform:translateY(48px) scale(.985);transition:opacity .6s ease,transform .8s cubic-bezier(.34,1.45,.64,1)}
+.rv.in{opacity:1;transform:none}
+.rv .rv-i{opacity:0;transform:translateY(28px);transition:opacity .5s ease var(--d,0ms),transform .7s cubic-bezier(.34,1.56,.64,1) var(--d,0ms)}
+.rv.in .rv-i{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.rv,.rv .rv-i{opacity:1!important;transform:none!important;transition:none!important}}

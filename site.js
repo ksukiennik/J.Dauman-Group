@@ -17,4 +17,16 @@
     box.innerHTML = out.join('');
   }
 
+
+  // Sections "jump in" as they scroll into view (skipped when the visitor prefers reduced motion)
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const groups = '.nums2,.svcs-grid,.cards,.points,.offs,.people,.args,.track,.reasons,.orgs,.expect,.pathnav';
+    const targets = [];
+    document.querySelectorAll('main > section:not(:first-of-type) > .wrap, main > section:not(:first-of-type) > .wrap + .wrap').forEach(w => {
+      w.classList.add('rv'); targets.push(w);
+      w.querySelectorAll(groups).forEach(g => [...g.children].forEach((c, i) => { c.classList.add('rv-i'); c.style.setProperty('--d', (i * 90) + 'ms'); }));
+    });
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -12% 0px', threshold: .08});
+    targets.forEach(t => io.observe(t));
+  }
 }
