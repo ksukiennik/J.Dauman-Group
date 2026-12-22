@@ -460,3 +460,9 @@ footer .social svg{width:19px;height:19px;fill:currentColor}
 .dd-menu a:hover,.dd-menu a[aria-current]{background:var(--tea-30)}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu{opacity:1;visibility:visible;transform:none}
 .expect.two-by-two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:560px){.expect.two-by-two{grid-template-columns:1fr}}
+
+/* About us hero: London photo in the right half */
+#about-hero .subpic{position:absolute;top:0;bottom:0;left:55%;right:0;background:url(london-hero.jpg) 62% 50%/cover no-repeat;z-index:1}
+#about-hero .px{z-index:2}
+@media(min-width:901px){#about-hero .wrap > *{max-width:calc(55vw - max(5vw, (100vw - 1180px) / 2) - 48px)}}
+@media(max-width:900px){#about-hero{padding-top:calc(clamp(220px,56vw,420px) + 40px)}#about-hero .subpic{left:0;bottom:auto;height:clamp(220px,56vw,420px);background-position:60% 55%}}
