@@ -438,3 +438,9 @@ button,input,select,textarea{font-family:var(--font)}
 .replier b{display:block;font-size:16px}
 .replier span{display:block;font-size:13px;opacity:.75;margin:2px 0 6px}
 .replier a{font-size:14px}
+
+/* Footer: social media icons (small tan squares, white logo) */
+footer .social{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:18px max(5vw,16px) 26px;max-width:1180px;margin:0 auto;box-sizing:border-box}
+footer .social a{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:3px;background:var(--tea);color:#fff;text-decoration:none;transition:background .2s}
+footer .social a:hover,footer .social a:focus-visible{background:var(--tea-d)}
+footer .social svg{width:19px;height:19px;fill:currentColor}
