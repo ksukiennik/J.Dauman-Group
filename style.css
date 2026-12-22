@@ -466,3 +466,10 @@ footer .social svg{width:19px;height:19px;fill:currentColor}
 #about-hero .px{z-index:2}
 @media(min-width:901px){#about-hero .wrap > *{max-width:calc(58vw - max(5vw, (100vw - 1180px) / 2) - 48px)}#about-hero.band{padding-top:clamp(32px,3.4vw,52px);padding-bottom:clamp(32px,3.4vw,52px)}#about-hero .wrap{min-height:calc(min(64svh,620px) + 2 * clamp(12px,1.5vw,24px) - 2 * clamp(32px,3.4vw,52px));display:flex;flex-direction:column;justify-content:center}#about-hero .h1{font-size:clamp(38px,3.6vw,54px)}#about-hero .crumb{margin-bottom:14px}#about-hero .wrap > p{margin-bottom:0}#about-hero .lead{font-size:18px;margin-top:14px}}
 @media(max-width:900px){#about-hero{padding-top:calc(clamp(220px,56vw,420px) + 40px)}#about-hero .subpic{left:0;bottom:auto;height:clamp(220px,56vw,420px);background-position:60% 55%}}
+
+/* About us: J.Dauman Group in numbers, tight like Poland in numbers on home */
+#group-numbers.band{padding-top:clamp(18px,1.8vw,28px);padding-bottom:clamp(18px,1.8vw,28px)}
+#group-numbers .nums2{margin-top:clamp(14px,1.6vw,22px)}
+#group-numbers .nums2 div{padding-top:12px}
+#group-numbers .nums2 b{font-size:clamp(28px,2.6vw,38px)}
+#group-numbers .nums2 span{margin-top:8px;font-size:14px;line-height:1.45}
