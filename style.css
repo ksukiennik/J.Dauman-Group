@@ -462,7 +462,7 @@ footer .social svg{width:19px;height:19px;fill:currentColor}
 .expect.two-by-two{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:560px){.expect.two-by-two{grid-template-columns:1fr}}
 
 /* About us hero: London photo in the right half */
-#about-hero .subpic{position:absolute;top:0;bottom:0;left:55%;right:0;background:url(london-hero.jpg) 62% 50%/cover no-repeat;z-index:1}
+#about-hero .subpic{position:absolute;top:0;bottom:0;left:58%;right:0;background:url(london-hero.jpg) 62% 50%/cover no-repeat;z-index:1}
 #about-hero .px{z-index:2}
-@media(min-width:901px){#about-hero .wrap > *{max-width:calc(55vw - max(5vw, (100vw - 1180px) / 2) - 48px)}}
+@media(min-width:901px){#about-hero .wrap > *{max-width:calc(58vw - max(5vw, (100vw - 1180px) / 2) - 48px)}#about-hero.band{padding-top:clamp(32px,3.4vw,52px);padding-bottom:clamp(32px,3.4vw,52px)}#about-hero .wrap{min-height:calc(min(64svh,620px) + 2 * clamp(12px,1.5vw,24px) - 2 * clamp(32px,3.4vw,52px));display:flex;flex-direction:column;justify-content:center}#about-hero .h1{font-size:clamp(38px,3.6vw,54px)}#about-hero .crumb{margin-bottom:14px}#about-hero .wrap > p{margin-bottom:0}#about-hero .lead{font-size:18px;margin-top:14px}}
 @media(max-width:900px){#about-hero{padding-top:calc(clamp(220px,56vw,420px) + 40px)}#about-hero .subpic{left:0;bottom:auto;height:clamp(220px,56vw,420px);background-position:60% 55%}}
